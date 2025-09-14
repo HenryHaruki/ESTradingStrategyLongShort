@@ -1,0 +1,46 @@
+{
+    "cloud-id": 16609279,
+    "organization-id": "892deda13b8f125a9f88887320837f5d",
+    "channel-id": "LOCAL-1c24bd0617ee4de159f90bf1c7539290",
+    "description": "",
+    "algorithm-language": "Python",
+    "parameters": {},
+    "python-venv": 1,
+    "backtestGrid": {
+        "xs": [
+            {
+                "chartName": "Strategy Equity",
+                "width": 12,
+                "height": 6,
+                "row": 1,
+                "column": 1,
+                "sort": 11
+            },
+            {
+                "chartName": "Portfolio Margin",
+                "width": 12,
+                "height": 6,
+                "row": 7,
+                "column": 1,
+                "sort": 71
+            },
+            {
+                "chartName": "Assets Sales Volume",
+                "width": 12,
+                "height": 5,
+                "row": 13,
+                "column": 1,
+                "sort": 131
+            },
+            {
+                "chartName": "Drawdown",
+                "width": 12,
+                "height": 4,
+                "row": 18,
+                "column": 1,
+                "sort": 181
+            }
+        ]
+    },
+    "deployment-target": "Cloud Platform"
+}
